@@ -22,4 +22,6 @@ I can give my territory back after a certain time. Therefore I don't need the as
 I can see my own stats on my dashboard, which territory was registered by me and when.
 ...
 
+I can logout from the site and my session does not exist anymore. No action is possible with my old token.
+
 
