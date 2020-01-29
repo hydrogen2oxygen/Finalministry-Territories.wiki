@@ -24,4 +24,8 @@ I can see my own stats on my dashboard, which territory was registered by me and
 
 I can logout from the site and my session does not exist anymore. No action is possible with my old token.
 
+# Ministry Servant Roles
+Some of the territories will be assigned to the groups where specific servants has the role as an admin (just for the territories assigned, with limited rights). They can assign territories to their own group members. But they cannot remove a territory. This is still the responsibility of the admin of all territories of an congregation.
 
+# Overseer role
+The overseer is able to print or generate the pdf with stats and details.
