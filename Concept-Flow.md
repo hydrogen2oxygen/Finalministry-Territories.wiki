@@ -9,6 +9,8 @@ Next I want to insert all preacher names, territories and the last entries so fa
 
 For some users I want to give special permission to change entries (ROLE_ ... spring security, entity role). When I do this, I insert an email address for them and they will be notified per email. They receive a token for typing in their password. Then they land on the dashboard.
 
+Additionally I can design new maps, with special polygons for the outer limits of the entire territory, and export them as KML for Google Maps. This overview of the maps is then displayed for the selection and distribution.
+
 # User
 I the **user** want to see which territory is assigned to me. One link opens a JPEG image, another the Google Map. The Google Map can be saved as a favorite on my phone. When a territory is not anymore assigned to me, I receive a notification per email and on the dashboard is a note too.
 ...
