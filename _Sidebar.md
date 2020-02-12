@@ -1,1 +1,1 @@
-* [Concept](Concept-Flow)
+[How to deploy to Heroku](How to deploy to Heroku)
